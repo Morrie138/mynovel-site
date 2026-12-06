@@ -1,7 +1,5 @@
 *.css binary
 *.js binary
-*.woff binary
-*.woff2 binary
 *.png binary
 *.svg binary
 *.ico binary
